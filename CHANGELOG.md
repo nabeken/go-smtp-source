@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.7.9](https://github.com/nabeken/go-smtp-source/compare/v0.7.8...v0.7.9) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update go to v1.27.5 ([#204](https://github.com/nabeken/go-smtp-source/issues/204)) ([f08ae81](https://github.com/nabeken/go-smtp-source/commit/f08ae816a498d165373760750a1be59976dff2cc))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([#203](https://github.com/nabeken/go-smtp-source/issues/203)) ([313fe22](https://github.com/nabeken/go-smtp-source/commit/313fe228429651ba2801ffb9c11e2bc19be6c415))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([#206](https://github.com/nabeken/go-smtp-source/issues/206)) ([599d693](https://github.com/nabeken/go-smtp-source/commit/599d693529e547985ee24e26054d1c14d93e5d3d))
+
 ## [0.7.8](https://github.com/nabeken/go-smtp-source/compare/v0.7.7...v0.7.8) (2026-11-18)
 
 
